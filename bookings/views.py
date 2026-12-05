@@ -45,10 +45,10 @@ def booking_create(request, service_id=None):
                 booking.duration = booking.service.duration
             
             booking.save()
-            messages.success(request, 'Booking created successfully! Please complete payment.')
+            messages.success(request, 'Booking created successfully! You can pay after service delivery.')
             
-            # Redirect to payment
-            return redirect('payments:checkout', booking_id=booking.id)
+            # Redirect to booking detail (no forced payment)
+            return redirect('bookings:detail', booking_id=booking.id)
         else:
             # Form is invalid, show errors
             for field, errors in form.errors.items():
