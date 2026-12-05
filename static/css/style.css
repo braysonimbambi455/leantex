@@ -1,9 +1,9 @@
 /* Custom styles for Leantex Platform */
 
 :root {
-    --primary-color: #059669;
-    --bs-primary: #059669;
-    --bs-primary-rgb: 5, 150, 105;
+    --primary-color: #b45309;
+    --bs-primary: #b45309;
+    --bs-primary-rgb: 180, 83, 9;
     --secondary-color: #6c757d;
     --success-color: #198754;
     --info-color: #0dcaf0;
@@ -27,7 +27,7 @@ main {
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(135deg, var(--primary-color) 0%, #047857 100%);
+    background: linear-gradient(135deg, var(--primary-color) 0%, #92400e 100%);
     padding: 80px 0;
 }
 
@@ -63,9 +63,9 @@ main {
 }
 
 .btn-primary:hover {
-    background: #047857;
+    background: #92400e;
     transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(5, 150, 105, 0.3);
+    box-shadow: 0 5px 15px rgba(180, 83, 9, 0.3);
 }
 
 /* Forms */
@@ -77,7 +77,7 @@ main {
 
 .form-control:focus {
     border-color: var(--primary-color);
-    box-shadow: 0 0 0 0.2rem rgba(5, 150, 105, 0.25);
+    box-shadow: 0 0 0 0.2rem rgba(180, 83, 9, 0.25);
 }
 
 /* Dashboard */
@@ -209,7 +209,7 @@ main {
 
 .progress-bar {
     transition: width 1s ease;
-    background: linear-gradient(90deg, #059669, #065f46);
+    background: linear-gradient(90deg, #b45309, #78350f);
 }
 
 /* Status Badges */
@@ -228,9 +228,9 @@ main {
 }
 
 .status-confirmed {
-    background: rgba(5, 150, 105, 0.15);
-    color: #047857;
-    border: 1px solid rgba(5, 150, 105, 0.3);
+    background: rgba(180, 83, 9, 0.15);
+    color: #92400e;
+    border: 1px solid rgba(180, 83, 9, 0.3);
 }
 
 .status-in-progress {
@@ -332,13 +332,13 @@ main {
 .quick-action-btn:hover {
     background: #e9ecef;
     transform: translateY(-3px);
-    color: #059669;
+    color: #b45309;
 }
 
 .quick-action-btn i {
     font-size: 2rem;
     margin-bottom: 10px;
-    color: #059669;
+    color: #b45309;
 }
 
 /* Notification Badge */
