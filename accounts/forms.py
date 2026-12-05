@@ -185,6 +185,14 @@ class ProfileUpdateForm(forms.ModelForm):
             'placeholder': 'Enter your physical address'
         })
     )
+    bio = forms.CharField(
+        required=False,
+        widget=forms.Textarea(attrs={
+            'class': 'form-control',
+            'rows': 3,
+            'placeholder': 'Tell us about yourself'
+        })
+    )
     city = forms.CharField(
         required=False,
         widget=forms.TextInput(attrs={
@@ -214,7 +222,7 @@ class ProfileUpdateForm(forms.ModelForm):
 
     class Meta:
         model = Profile
-        fields = ['phone_number', 'address', 'city', 'profile_picture', 
+        fields = ['phone_number', 'bio', 'address', 'city', 'profile_picture', 
                  'email_notifications', 'sms_notifications']
 
     def clean_profile_picture(self):

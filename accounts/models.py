@@ -14,6 +14,7 @@ class Profile(models.Model):
     phone_number = models.CharField(max_length=15, blank=True)
     role = models.CharField(max_length=20, choices=USER_ROLES, default='customer')
     address = models.TextField(blank=True)
+    bio = models.TextField(blank=True)
     city = models.CharField(max_length=100, blank=True)
     profile_picture = models.ImageField(upload_to='profiles/', null=True, blank=True)
     email_notifications = models.BooleanField(default=True)

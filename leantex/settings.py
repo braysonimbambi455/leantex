@@ -88,8 +88,9 @@ import os
 DATABASES = {
     'default': dj_database_url.config(
         default='postgresql://postgres:brayson455@localhost:5432/leantex_db',
-        conn_max_age=600,
-        ssl_require=True  # Add this line
+        conn_max_age=0,
+        conn_health_checks=True,
+        ssl_require=True
     )
 }
 # Password validation
